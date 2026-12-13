@@ -8,7 +8,7 @@ textarea,
 select,
 button {
   color: #473b35;
-  font-family: Garamond, "Book Antiqua", Palatino, Jane Austen, serif !important;
+  font-family: 'Lucida Grande', 'Lucida Sans Unicode', Verdana, Helvetica, sans-serif, 'GNU Unifont' !important;
 }
 
 blockquote {
@@ -353,7 +353,7 @@ div.comment {
 .userstuff p,
 .userstuff details {
   font-size: 15px;
-  font-family: Garamond, "Book Antiqua", Palatino, serif !important;
+  font-family: 'Lucida Grande', 'Lucida Sans Unicode', Verdana, Helvetica, sans-serif, 'GNU Unifont' !important;
 }
 
 div.preface {
@@ -942,7 +942,7 @@ body,
 .dynamic form,
 .secondary,
 .dropdown {
-  font-family: "Garamond", "Book Antiqua", "Palatino, serif";
+  font-family: 'Lucida Grande', 'Lucida Sans Unicode', Verdana, Helvetica, sans-serif, 'GNU Unifont' !important;
 }
 
 .autocomplete,
@@ -1230,3 +1230,4 @@ img[src$="/images/lockblue.png"] {
   font-size: 15px;
   font-family: 'Lucida Grande', 'Lucida Sans Unicode', Verdana, Helvetica, sans-serif, 'GNU Unifont' !important;
 }
+
