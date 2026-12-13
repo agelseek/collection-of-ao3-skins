@@ -8,7 +8,7 @@ textarea,
 select,
 button {
   color: #c6bea8;
-  font-family: Garamond, "Book Antiqua", Palatino, Jane Austen, serif !important;
+  font-family: 'Lucida Grande', 'Lucida Sans Unicode', Verdana, Helvetica, sans-serif, 'GNU Unifont' !important;
 }
 
 blockquote {
@@ -80,7 +80,7 @@ h4 {
   font-variant: small-caps;
   font-size: 15px;
   font-weight: bold;
-  font-family: Garamond, "Book Antiqua", Palatino, Jane Austen, serif !important;
+  font-family: 'Lucida Grande', 'Lucida Sans Unicode', Verdana, Helvetica, sans-serif, 'GNU Unifont' !important;
 }
 
 #header .menu li a {
@@ -172,7 +172,7 @@ h4 {
 #header .primary .dropdown:hover a,
 #header .primary .dropdown a:focus {
   color: #c6bea8;
-  font-family: Garamond, "Book Antiqua", Palatino, Jane Austen, serif !important;
+  font-family: 'Lucida Grande', 'Lucida Sans Unicode', Verdana, Helvetica, sans-serif, 'GNU Unifont' !important;
 }
 
 #header .actions a:hover,
@@ -370,7 +370,7 @@ div.preface {
 .userstuff p,
 .userstuff details {
   font-size: 15px;
-  font-family: Garamond, "Book Antiqua", Palatino, serif !important;
+  font-family: 'Lucida Grande', 'Lucida Sans Unicode', Verdana, Helvetica, sans-serif, 'GNU Unifont' !important;
 }
 
 dl.meta {
@@ -471,7 +471,7 @@ form blockquote.userstuff {
 
 .toggled form fieldset {
   color: #c6bea8;
-  font-family: Garamond, "Book Antiqua", Palatino, Jane Austen, serif !important;
+  font-family: 'Lucida Grande', 'Lucida Sans Unicode', Verdana, Helvetica, sans-serif, 'GNU Unifont' !important;
 }
 
 form dl {
@@ -1067,7 +1067,7 @@ ul.ui-autocomplete .ui-menu-item-wrapper {
   background: linear-gradient(180deg, rgba(126, 115, 81) 0%, rgba(91, 81, 61) 100%);
   box-shadow: none;
   border: 1px solid #210502;
-  font-family: Garamond, "Book Antiqua", Palatino, Jane Austen, serif !important;
+  font-family: 'Lucida Grande', 'Lucida Sans Unicode', Verdana, Helvetica, sans-serif, 'GNU Unifont' !important;
 }
 
 input[type="radio"] + label,
@@ -1255,4 +1255,10 @@ img[src$="/images/skins/iconsets/default/icon_collection.png"] {
 img[src$="/images/lockblue.png"] {
   padding: 15px 0 0 15px;
   background-position: -155px -305px;
+}
+
+.userstuff p,
+.userstuff details {
+  font-size: 15px;
+  font-family: 'Lucida Grande', 'Lucida Sans Unicode', Verdana, Helvetica, sans-serif, 'GNU Unifont' !important;
 }
